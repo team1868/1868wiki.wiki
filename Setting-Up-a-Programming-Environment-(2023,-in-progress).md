@@ -1,5 +1,3 @@
-## Setting Up a Programming Environment (2023)
-
 Please read **ALL** instructions. This has more and different steps from the workshop installation.
 
 Only follow instructions for the correct computer type. If you get stuck: skip, and go through to the bottom and download everything but DO NOT install it yet. **YOU CANNOT DOWNLOAD THESE FILES AT THE LAB. DO NOT WAIT UNTIL THE LAST MINUTE!** These may take 2-3 hours.
