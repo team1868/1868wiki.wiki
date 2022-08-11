@@ -1,5 +1,3 @@
-## Coding Conventions
-
 ### Naming
 Camel case is how we name **variables**, because it makes names easier to read. The first letter is lower case, and the first letter of every word after is uppercase.
 * this is camelCase: `myVariable`
