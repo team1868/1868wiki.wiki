@@ -32,6 +32,7 @@ if (true) //wrong
 
 ### Miscellaneous
 For loops: use `i` as the name of the counter variable, then `j` then `k` afterwards, etc.
+
 Spacing: put spaces between operators
 * Enter after each statement
 * `int a = 10;` instead of `int a=10;`
