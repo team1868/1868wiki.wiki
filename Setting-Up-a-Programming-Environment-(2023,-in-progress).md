@@ -109,7 +109,7 @@ Uninstallation Process for wpilib/VSCode:
 7. Verify that there are 2 generated Desktop Icons and folder (2022 WPILib VS Code, 2022 WPILib Documentation, 2022 WPILib Tools)
 
 
-![https://cdn.discordapp.com/attachments/667908923226849288/1007383770527186954/folders.png](Folders & Icons)
+![Folders & Icons](https://cdn.discordapp.com/attachments/667908923226849288/1007383770527186954/folders.png)
 
 ### All
 
