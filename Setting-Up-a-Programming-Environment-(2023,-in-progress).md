@@ -133,7 +133,8 @@ To complete installations, create a project in VSCode. This is what will be used
 ***
 
 ## CTRE Phoenix
-Go to VS Code, right click `build.gradle` in project, “manage vendor libraries” install new online and copy paste this link then enter.  This disregards whatever you downloaded earlier, so you need internet for this step: 
+Go to VS Code, right click `build.gradle` in project, navigate to "manage vendor libraries," then click "install new online," and copy paste this link then enter.  
+* alternative way: do `cmd+shift+p` on mac and `ctrl+shift+p` on windows, then type "manage vendor libraries," "install new online," etc.
 * [https://maven.ctr-electronics.com/release/com/ctre/phoenix/Phoenix-frc2022-latest.json](https://maven.ctr-electronics.com/release/com/ctre/phoenix/Phoenix-frc2022-latest.json)
 It will begin building (text will appear at bottom).  Leave your computer on until it is finished (BUILD SUCCESSFUL)
 
@@ -149,6 +150,9 @@ Online version now works for 2022!
 
 Use online installation [https://software-metadata.revrobotics.com/REVLib.json](https://software-metadata.revrobotics.com/REVLib.json), same as CTRE.
 
+***
+## PhotonLib (vision)
+Use online installation [https://maven.photonvision.org/repository/internal/org/photonvision/PhotonLib-json/1.0/PhotonLib-json-1.0.json](https://maven.photonvision.org/repository/internal/org/photonvision/PhotonLib-json/1.0/PhotonLib-json-1.0.json), same as CTRE.
 ***
 
 ## FRC Tools (WINDOWS ONLY)
