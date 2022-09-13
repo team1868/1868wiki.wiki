@@ -1,4 +1,4 @@
-This is the mac os instructions. If you get stuck, ping the programming slack channel and include the log.txt file that if there are script failures. **PLEASE ATTEMPT TO INSTALL AT HOME AND AT LEAST DOWNLOAD THE [`FRCLibResoures2022Mac.zip`](https://drive.google.com/drive/folders/1ATLH8ThujsxCRlkLSCcgYVKoJcTqe1xu) BEFORE COMING TO LAB. DO NOT WAIT UNTIL THE LAST MINUTE!** It may take 2-3 hours.
+These are the MacOS instructions. If you get stuck, ping the programming slack channel and include the log.txt file that if there are script failures. **PLEASE ATTEMPT TO INSTALL AT HOME AND AT LEAST DOWNLOAD THE [`FRCLibResoures2022Mac.zip`](https://drive.google.com/drive/folders/1ATLH8ThujsxCRlkLSCcgYVKoJcTqe1xu) BEFORE COMING TO LAB. DO NOT WAIT UNTIL THE LAST MINUTE!** It may take 2-3 hours.
 
 Before starting:
 * Save and close other application work (installation may require restarting computer)
@@ -34,6 +34,10 @@ Installs `WPILib 2022.4.1` with `VSCode 1.63.2`.
   * Select `Install for this User`
   * Select `Select existing VS Code zip for offline install on this computer` and in the pop up file selection window choose `WPILib-VSCode-1.63.2.zip` found in the `~/Downloads/FRCLibResoures2022Mac` directory.
 4. Click Finish and move the shortcut to the dock.
+
+## Install Xcode
+1. Navigate to [Xcode Developer Tools in the app store](https://apps.apple.com/us/app/xcode/id497799835)
+2. Follow the App Store instructions to install Xcode Developer Tools
 
 ## 3rd party WPILib libraries
 
