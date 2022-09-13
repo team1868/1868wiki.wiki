@@ -50,3 +50,9 @@ cd ~/Downloads/FRCLibResoures2022Mac
 ```
 ./frc_install.sh
 ```
+
+## Install Visual Studio Code plugins
+1. Open Visual Studio Code
+2. Select `Extensions` from the left navigation bar
+3. Search for `xaver.clang-format`
+4. Install the `Clang-Format` extension
