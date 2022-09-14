@@ -33,6 +33,9 @@ Installs `WPILib 2022.4.1` with `VSCode 1.63.2`.
   * Select `Start`
   * Select `Install for this User`
   * Select `Select existing VS Code zip for offline install on this computer` and in the pop up file selection window choose `WPILib-VSCode-1.63.2.zip` found in the `~/Downloads/FRCLibResoures2022Mac` directory.
+
+![VS CODE](https://cdn.discordapp.com/attachments/667908923226849288/1019643621655457882/vscode.png)
+
 4. Click Finish and move the shortcut to the dock.
 
 ## Install Xcode
@@ -50,6 +53,8 @@ cd ~/Downloads/FRCLibResoures2022Mac
 ```
 ./frc_install.sh
 ```
+
+![bash file](https://cdn.discordapp.com/attachments/667908923226849288/1019643621370253442/bash.png)
 
 ## Install VSCode plugins
 1. Open VSCode
