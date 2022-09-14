@@ -54,5 +54,10 @@ cd ~/Downloads/FRCLibResoures2022Mac
 ## Install VSCode plugins
 1. Open VSCode
 2. Select `Extensions` from the left navigation bar
+
+![Extensions](https://cdn.discordapp.com/attachments/667908923226849288/1019642563751313408/extensions.png)
+
 3. Search for `xaver.clang-format`
 4. Install the `Clang-Format` extension
+
+![Clang Format](https://cdn.discordapp.com/attachments/667908923226849288/1019642109143298118/clang_format.png)
