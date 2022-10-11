@@ -3,8 +3,10 @@ Camel case is how we name **variables**, because it makes names easier to read. 
 * this is camelCase: `myVariable`
 * this is not: `MyVariable`, `MYvArIaBlE`, `myvariable`, `my_variable`
 
+For class variables (such as a motor in a subsystem), the naming convention for variables still applies, but include an underscore BEFORE the variable name. For example: `_leftMotor` is acceptable. 
+
 Please do not create excessively long names, but also not too short to be vague.
-* this is ok: `timeSinceLastRun`, `rightMotor`, `chiliPineapplePizza`
+* this is ok: `timeSinceLastRun`, `_rightMotor`, `chiliPineapplePizza`
 * this is not: `time`, `timeSinceStartOfLastRun`, `motor`, `chiliPineapplePizzaWithExtraCheese`
 
 Enums all start with `k`, like `kIntakeUp` and `kIntakeDown` instead of `intakeUp` and `intakeDown`.
