@@ -3,7 +3,7 @@ Camel case is how we name **variables**, because it makes names easier to read. 
 * this is camelCase: `myVariable`
 * this is not: `MyVariable`, `MYvArIaBlE`, `myvariable`, `my_variable`
 
-For class variables (such as a motor in a subsystem), the naming convention for variables still applies, but include an underscore BEFORE the variable name. For example: `_leftMotor` is acceptable. 
+For class variables (such as a motor in a subsystem), the naming convention for variables still applies, but include an underscore BEFORE the variable name. For example: `_leftMotor` is an acceptable class variable. 
 
 Please do not create excessively long names, but also not too short to be vague.
 * this is ok: `timeSinceLastRun`, `_rightMotor`, `chiliPineapplePizza`
