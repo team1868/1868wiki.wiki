@@ -1,40 +1,242 @@
-### Naming
-Camel case is how we name **variables**, because it makes names easier to read. The first letter is lower case, and the first letter of every word after is uppercase.
-* this is camelCase: `myVariable`
-* this is not: `MyVariable`, `MYvArIaBlE`, `myvariable`, `my_variable`
+## Setup
 
-For class variables (such as a motor in a subsystem), the naming convention for variables still applies, but include an underscore BEFORE the variable name. For example: `_leftMotor` is an acceptable class variable. 
 
-Please do not create excessively long names, but also not too short to be vague.
-* this is ok: `timeSinceLastRun`, `_rightMotor`, `chiliPineapplePizza`
-* this is not: `time`, `timeSinceStartOfLastRun`, `motor`, `chiliPineapplePizzaWithExtraCheese`
+### Project Creation
 
-Enums all start with `k`, like `kIntakeUp` and `kIntakeDown` instead of `intakeUp` and `intakeDown`.
+This assumes you’ve followed the environment setup guide
 
-Class variables all end with an `_`, and are defined in the `.h` file. For example, `leftJoy_` and not `leftJoy`.
 
-**Constants**: keep in all capital letters
-* for example, `INTAKE_MOTOR_PORT`, not `intakePort` or `intake_motor_port` or `intakemotorport`
-* constants should all be defined in the `PORTS.h` file.
 
-### Brackets and Indentation
-An extra enter is not needed before the opening bracket, this just makes the code needlessly longer. Add another tab within every bracket (if adding an if statement in an if statement, the inside of the second if statement should have 2 tabs).
+1. Use WPI lib project template or the robot builder tool to structure your project
+2. Add vendor dependencies (from offline installs as much as possible)
+    1. Every season these should be updated so do not copy them from old projects
+3. Add clang format file from this wiki &lt;add link here>
+4. Add pre-commit configuration file &lt;add link here>
+5. Install pre-commit using `pre-commit install`
 
+
+### Cloning an Existing Repository
+
+
+
+1. `git clone ….`
+2. `pre-commit install`
+
+
+## General
+
+
+### Tooling
+
+
+
+1. VScode
+    1. Integrated developer environment (IDE) that integrates with WPILIB
+2. Clang format
+
+    1. We use clang-format to auto format our code using a custom clang-format file <insert link>
+    2. Install the `xaver.clang-format` Clang-Format vscode plugin and use `shift + option + f` on mac and `alt + shift + f` on windows to autoformat the current file
+3. Pre-commit
+    1. Pre-commit forces your files to be formatted before committing them
+4. Photon vision
+    1. 3’rd party vision library
+5. CTRE libraries (Phoenix)
+6. REV libraries
+
+
+## Contribution Standards
+
+
+### Github etiquette and guidelines
+
+
+
+* `main` is the default branch
+    * The default branch will be protected, blocking direct pushes
+    * Use PR’s to merge code into the `main` branch
+* All PR’s should
+    * Be reviewed by a lead or a mentor before merging
+        * Designated repository admins may bypass merge checks and review requirement
+    * Be built locally and tests ran
+        * We’re looking into CI that will auto build and test
+        * Build errors should never be merged into main
+* All work and development should happen in feature branches
+    * Feature branches should be named `{your name or github userid}/{branch_name}`
+* Do not fork private repositories!
+* Github projects – project management solution
+    * How we’ll track tasks, issues, and development for the 2022 season
+    * Assign yourself tasks and update those tasks upon completion
+    * Tag PR’s with keywords to link them to issues
+        * close
+        * closes
+        * closed
+        * fix
+        * fixes
+        * fixed
+        * resolve
+        * resolves
+        * resolved
+
+
+### File Naming Conventions
+
+
+
+* Directory structure of files will be reviewed on a per project basis. Library like code that is more independent of the specific robot implementation should usually be contained in directories that make it easy to copy/port to other projects
+    * Directories should be lowercase
+    * Logical groups of commands should collected in a directory within `cpp/commands/grouping`
+* Subsystem class definition (`.cpp`) and class declaration (`.h`) should be in dedicated files named to match the class contained
+* Base commands should be defined within dedicated files named to match the command contained
+* Multiple parallel or sequential command groups may be defined or declared within a single file
+    * Command must be logically grouped and may be split depending on total file length
+    * Name the file something that encapsulates the logical group of commands
+* Multiple commands that enhance and extend a base command may be defined or declared within a single file
+    * Commands must stay logically grouped and may be split depending on total file length
+    * Name the file something that encapsulates the logical group of commands
+* Constant and configuration value headers should be named in `ALL_CAPS.h`
+
+
+## Code Standards
+
+
+### General
+
+
+
+1. Code flow
+    1. Code should be simplistic, logically organized, and self explanatory
+    2. Organizing groups of logical operations and functions prevents monolithic functions
+        1. For example, grouping the smartdashboard initialization actions and grouping the smartdashboard update actions makes the code more readable by reducing the constructor and periodic functions
+2. Code commenting
+    3. Well written flowing code should not necessitate large and consistent commenting
+    4. Comment large blocks of code, why it’s commented and potentially why it should remain commented rather than deleted
+    5. Use comment keywords to make specific tasks easy to find
+        2. TODO in the line before with a short description of what needs to be done or an issue number
+        3. TUNE for values that need to be verified and potentially retuned
+        4. COMPCHECK for values that need to be verified and retuned at every competition
+3. Logical naming
+    6. Variables should be logically and intuitively names (see Variable Naming Conventions section)
+4. Units and typing
+    7. Strict typing should be used wherever possible
+        5. Hold onto the type for as long as possible, only converting to a raw double value when invoking a library function
+    8. In code, the following units are Space Cookie defaults
+        6. Distance = Meters
+        7. Rotation = Degrees
+        8. Voltage = Volts
+        9. Resistance = Ohms
+
+
+### Variable Naming Conventions
+
+
+
+* Local variables should use camelCase formatting
+    * Units should not be included in the variable name, strict typing should handle this for us
+* Functions should use `CapitalCase` formatting
+* Class names should use `CapitalCase`
+    * For classes that are questionably 1 or 2 words, please assume they are 1 word
+        * `Controlboard` rather than `ControlBoard`
+        * `Drivetrain` rather than `DriveTrain`
+    * Subsystems should be nouns, 1 word, and kept as simple as possible 
+* All member variables should use a `_` prefix to the camelCase name – e.g. `_variableName`
+* Global and static class constants should be ALL_CAPITAL_LETTERS_WITH_UNDERSCORES
+    * const variables should follow standard member variable naming
+* Enums should follow class naming convention (`CapitalCase`)
+    * Enum values should follow global and static class naming convention (`ALL_CAPS`)
+
+
+### Coding conventions:
+
+
+
+* Auto typing may be used for local variables within functions
+    * In general use auto when
+        * Receiving a value from a function (`auto val = function(example);`)
+        * Getting a derived type from a unit operation (`auto speed = 5_m / 1_s;`).
+* Right `const` definitions where possible
+    * `double const` (rather than `const double`)
+* Use [ternary functions](https://www.w3schools.com/cpp/cpp_conditions_shorthand.asp) liberally
+    * Code readability is a top priority, ternary functions usually improve code readability but there are edge cases where if else statements are acceptable
+* Spaces not tabs, vscode will automatically convert them with correct configuration
+    * 4 spaces indent for standard tab
+    * 3 space indent on public, private, and other keywords
+* Empty newline at end of file
+* #include can use `<>` or `""` around the include file name and path. We will try to be consistent and use `""` for any header files written by us and `<>` for library level header files from C++ standard lib or the various FRC specific vendor libraries.
+    * Includes should be grouped `<>` vs. `""` syntax and alphabetized within those groups
+* Use minimal headers everywhere
+    * .h files should only include the headers necessary to declare the class
+    * Header files necessary to define the class should be added to the `.cpp` file
+    * Minimizing the number of includes and optimizing the location of the includes has a huge impact on build times
+
+TODO better examples
+
+Example.h file
 ```
-if (true) { //correct
-  //insert code here;
-}
-```
-```
-if (true) //wrong
-{
-  //insert code here;
-}
+#pragma once
+
+#include <library1.h>
+#include <vector>
+
+#include “ourHeader.h”
 ```
 
-### Miscellaneous
-For loops: use `i` as the name of the counter variable, then `j` then `k` afterwards, etc.
+Example.cpp file
+```
+#include “Example.h”
 
-Spacing: put spaces between operators
-* Enter after each statement
-* `int a = 10;` instead of `int a=10;`
+#include <other/library2.h>
+#include <sdtlib/Header.h>
+
+#include “ourHeader.h”
+```
+
+
+* Namespace usage
+    * Use namespaces whenever unit libraries are included
+    * Use namespace when necessary to improve readability
+        * e.g. long chains of  namespaces from the ctre library
+    * We never utilize`using namespace std` or `using namespace frc`
+* Explicit memory management
+    * The `new` operator should never be used!!!!!!!!
+* Constructors
+    * Constructors should use initializer lists whenever possible
+    * Any object that relies on constexpr values pulled from a constants header should be initialized in the .h file rather than in the constructor
+        * The order in which they are declared should match the order of the arguments and order of initialization
+
+TODO add example
+
+
+
+* References vs raw pointers vs raw objects
+    * The robot container should own the raw objects
+    * References are passed to subsystems and commands
+    * Constructors for subsystems and commands should only be ran once
+    * In general, there should be very few to no pointers usage in the robot code
+        * All pointer usage should be used in context of a 3’rd party library call
+    * 2022 code (post-code cleanup) is a good example of this done properly
+
+ 
+```
+class RobotContainer {
+   public:
+    Subsystem1 _subsystem1{};
+    Subsystem2 _subsystem2{};
+    Subsystem3 _subsystem3{};
+
+    Command1 _command1{_subsystem1};
+    Command2 _command2{_subsystem1, _subsystem2};
+    Command3 _command3{_subsystem3};
+};
+```
+
+Subsystems are passed by reference to commands and commands store that reference. That reference should be private
+```
+class ExampleCommand : {
+   public:
+    ExampleCommand(Drivetrain& drivetrain, Controlboard& controlboard) : _drivetrain{drivetrain}, _controlboard{controlboard} {}
+
+   private:
+    Drivetrain& _drivetrain;
+    Controlboard& _controlboard;
+};
+```
