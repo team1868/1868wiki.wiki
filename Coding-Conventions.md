@@ -108,22 +108,22 @@ This assumes you’ve followed the environment setup guide
     2. Organizing groups of logical operations and functions prevents monolithic functions
         1. For example, grouping the smartdashboard initialization actions and grouping the smartdashboard update actions makes the code more readable by reducing the constructor and periodic functions
 2. Code commenting
-    3. Well written flowing code should not necessitate large and consistent commenting
-    4. Comment large blocks of code, why it’s commented and potentially why it should remain commented rather than deleted
-    5. Use comment keywords to make specific tasks easy to find
-        2. TODO in the line before with a short description of what needs to be done or an issue number
-        3. TUNE for values that need to be verified and potentially retuned
-        4. COMPCHECK for values that need to be verified and retuned at every competition
+    1. Well written flowing code should not necessitate large and consistent commenting
+    2. Comment large blocks of code, why it’s commented and potentially why it should remain commented rather than deleted
+    3. Use comment keywords to make specific tasks easy to find
+        1. TODO in the line before with a short description of what needs to be done or an issue number
+        2. TUNE for values that need to be verified and potentially retuned
+        3. COMPCHECK for values that need to be verified and retuned at every competition
 3. Logical naming
-    6. Variables should be logically and intuitively names (see Variable Naming Conventions section)
+    1. Variables should be logically and intuitively names (see Variable Naming Conventions section)
 4. Units and typing
-    7. Strict typing should be used wherever possible
-        5. Hold onto the type for as long as possible, only converting to a raw double value when invoking a library function
-    8. In code, the following units are Space Cookie defaults
-        6. Distance = Meters
-        7. Rotation = Degrees
-        8. Voltage = Volts
-        9. Resistance = Ohms
+    1. Strict typing should be used wherever possible
+        1. Hold onto the type for as long as possible, only converting to a raw double value when invoking a library function
+    2. In code, the following units are Space Cookie defaults
+        1. Distance = Meters
+        2. Rotation = Degrees
+        3. Voltage = Volts
+        4. Resistance = Ohms
 
 
 ### Variable Naming Conventions
