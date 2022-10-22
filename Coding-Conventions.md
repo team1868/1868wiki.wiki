@@ -137,7 +137,8 @@ This assumes you’ve followed the environment setup guide
     * For classes that are questionably 1 or 2 words, please assume they are 1 word
         * `Controlboard` rather than `ControlBoard`
         * `Drivetrain` rather than `DriveTrain`
-    * Subsystems should be nouns, 1 word, and kept as simple as possible 
+    * Subsystem names should be nouns, 1 word, and kept as simple and generic as possible
+    * Subsystem names should capture the main function rather than the specific years implementation (`Drivetrain` rather than `Swerve`)
 * All member variables should use a `_` prefix to the camelCase name – e.g. `_variableName`
 * Global and static class constants should be ALL_CAPITAL_LETTERS_WITH_UNDERSCORES
     * const variables should follow standard member variable naming
