@@ -8,6 +8,7 @@
 * `main` is the default branch
     * The default branch will be protected, blocking direct pushes
     * Use PR’s to merge code into the `main` branch
+        * In your first PR each season, make sure to add your name and github username to CONTRIBUTORS.MD
 * All PR’s should
     * Be reviewed by a lead or a mentor before merging
         * Designated repository admins may bypass merge checks and review requirement
