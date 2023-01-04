@@ -129,9 +129,9 @@
     * Header files necessary to define the class should be added to the `.cpp` file
     * Minimizing the number of includes and optimizing the location of the includes has a huge impact on build times
 
-TODO better examples
 
 [Example .h file](https://github.com/team1868/swerve365/blob/main/src/main/include/subsystems/VisionController.h)
+
 [Example .cpp file](https://github.com/team1868/swerve365/blob/main/src/main/cpp/subsystems/Drivetrain.cpp)
 
 
