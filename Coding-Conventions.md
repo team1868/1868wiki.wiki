@@ -8,19 +8,33 @@ This assumes you’ve followed the environment setup guide
 
 
 1. Use WPI lib project template or the robot builder tool to structure your project
-2. Add vendor dependencies (from offline installs as much as possible)
-    1. Every season these should be updated so do not copy them from old projects
-3. Add clang format file from this wiki &lt;add link here>
-4. Add pre-commit configuration file &lt;add link here>
+2. Add vendor dependencies (every season these should be updated so do not copy them from old projects)
+3. Add [clang format file](https://github.com/team1868/1868wiki/blob/main/.clang-format) in the project's root directory
+4. Add [pre-commit configuration file](https://github.com/team1868/1868wiki/blob/main/.pre-commit-config.yaml) in the project's root directory
 5. Install pre-commit using `pre-commit install`
+6. (optional) Add workflows from previous projects .github directory for extra checks and repository configurations
 
 
 ### Cloning an Existing Repository
 
 
 
-1. `git clone ….`
-2. `pre-commit install`
+1. `git clone <repo url>`
+2. `cd <repo directory>`
+3. `pre-commit install`
+
+### Update a branch to match what's on github.com
+
+1. `git checkout <branch name>`
+2. `git pull`
+
+### Bring a branch up to date with `main`
+
+1. `git fetch origin`
+2. `git checkout <branch name>`
+3. `git merge origin/main`
+4. `:wq` -- to resolve the message that pops up
+
 
 
 ## General
@@ -33,9 +47,7 @@ This assumes you’ve followed the environment setup guide
 1. VScode
     1. Integrated developer environment (IDE) that integrates with WPILIB
 2. Clang format
-
-    1. We use clang-format to auto format our code using a custom clang-format file <insert link>
-    2. Install the `xaver.clang-format` Clang-Format vscode plugin and use `shift + option + f` on mac and `alt + shift + f` on windows to autoformat the current file
+    1. We use clang-format to auto format our code using a [custom clang-format file](https://github.com/team1868/1868wiki/blob/main/.clang-format). With the `xaver.clang-format` vscode plugin installed, use `shift + option + f` on mac and `alt + shift + f` on windows to auto-format the current file.
 3. Pre-commit
     1. Pre-commit forces your files to be formatted before committing them
 4. Photon vision
@@ -58,13 +70,15 @@ This assumes you’ve followed the environment setup guide
     * Be reviewed by a lead or a mentor before merging
         * Designated repository admins may bypass merge checks and review requirement
     * Be built locally and tests ran
-        * We’re looking into CI that will auto build and test
+        * CI will run and catch errors, but should be used as verification rather than testing
         * Build errors should never be merged into main
 * All work and development should happen in feature branches
     * Feature branches should be named `{your name or github userid}/{branch_name}`
+    * Branches without username prefixes are reserved for releases and joint development branches
+    * After the PR is merged, delete the feature branch
 * Do not fork private repositories!
 * Github projects – project management solution
-    * How we’ll track tasks, issues, and development for the 2022 season
+    * How we’ll track tasks, issues, and development for the 2023 season
     * Assign yourself tasks and update those tasks upon completion
     * Tag PR’s with keywords to link them to issues
         * close
@@ -85,6 +99,7 @@ This assumes you’ve followed the environment setup guide
 * Directory structure of files will be reviewed on a per project basis. Library like code that is more independent of the specific robot implementation should usually be contained in directories that make it easy to copy/port to other projects
     * Directories should be lowercase
     * Logical groups of commands should collected in a directory within `cpp/commands/grouping`
+    * The [swerve code repository developed for 2023](https://github.com/team1868/swerve1868) is currently the best example for directory structure
 * Subsystem class definition (`.cpp`) and class declaration (`.h`) should be in dedicated files named to match the class contained
 * Base commands should be defined within dedicated files named to match the command contained
 * Multiple parallel or sequential command groups may be defined or declared within a single file
@@ -94,6 +109,9 @@ This assumes you’ve followed the environment setup guide
     * Commands must stay logically grouped and may be split depending on total file length
     * Name the file something that encapsulates the logical group of commands
 * Constant and configuration value headers should be named in `ALL_CAPS.h`
+    * `PORTS` files contain sensor/motor ID and port numbers
+    * `CONFS` files contain constants used by .h files in declaration
+    * `CONSTS` files contain constants used in implementation and definition
 
 
 ## Code Standards
@@ -106,10 +124,10 @@ This assumes you’ve followed the environment setup guide
 1. Code flow
     1. Code should be simplistic, logically organized, and self explanatory
     2. Organizing groups of logical operations and functions prevents monolithic functions
-        1. For example, grouping the smartdashboard initialization actions and grouping the smartdashboard update actions makes the code more readable by reducing the constructor and periodic functions
+        1. e.g. grouping the smartdashboard initialization actions and grouping the smartdashboard update actions in their own functions makes the code more readable by reducing the length of constructor and periodic functions
 2. Code commenting
-    1. Well written flowing code should not necessitate large and consistent commenting
-    2. Comment large blocks of code, why it’s commented and potentially why it should remain commented rather than deleted
+    1. Well written code that logically flows should not necessitate consistent commenting
+    2. If commenting out a large block of code, comment and note why it’s commented and why it should remain in the code commented out rather than deleted entirely
     3. Use comment keywords to make specific tasks easy to find
         1. TODO in the line before with a short description of what needs to be done or an issue number
         2. TUNE for values that need to be verified and potentially retuned
@@ -130,8 +148,8 @@ This assumes you’ve followed the environment setup guide
 
 
 
-* Local variables should use camelCase formatting
-    * Units should not be included in the variable name, strict typing should handle this for us
+* Local variables should use `camelCase` formatting
+    * Units should not be included in the variable name, strict typing should handle this info for us
 * Functions should use `CapitalCase` formatting
 * Class names should use `CapitalCase`
     * For classes that are questionably 1 or 2 words, please assume they are 1 word
@@ -142,7 +160,7 @@ This assumes you’ve followed the environment setup guide
 * All member variables should use a `_` prefix to the camelCase name – e.g. `_variableName`
 * Global and static class constants should be ALL_CAPITAL_LETTERS_WITH_UNDERSCORES
     * const variables should follow standard member variable naming
-* Enums should follow class naming convention (`CapitalCase`)
+* Enums typenames should follow class naming convention (`CapitalCase`)
     * Enum values should follow global and static class naming convention (`ALL_CAPS`)
 
 
@@ -171,25 +189,9 @@ This assumes you’ve followed the environment setup guide
 
 TODO better examples
 
-Example.h file
-```
-#pragma once
+[Example .h file](https://github.com/team1868/swerve365/blob/main/src/main/include/subsystems/VisionController.h)
+[Example .cpp file](https://github.com/team1868/swerve365/blob/main/src/main/cpp/subsystems/Drivetrain.cpp)
 
-#include <library1.h>
-#include <vector>
-
-#include “ourHeader.h”
-```
-
-Example.cpp file
-```
-#include “Example.h”
-
-#include <other/library2.h>
-#include <sdtlib/Header.h>
-
-#include “ourHeader.h”
-```
 
 
 * Namespace usage
@@ -209,12 +211,13 @@ TODO add example
 
 
 * References vs raw pointers vs raw objects
-    * The robot container should own the raw objects
+    * The robot container should own the raw subsystem objects
+        * Subsystem objects can own other systems, sensors, motor, and other objects
     * References are passed to subsystems and commands
     * Constructors for subsystems and commands should only be ran once
     * In general, there should be very few to no pointers usage in the robot code
         * All pointer usage should be used in context of a 3’rd party library call
-    * 2022 code (post-code cleanup) is a good example of this done properly
+    * 2023 code and 2022 released is a good example of this done properly
 
  
 ```
