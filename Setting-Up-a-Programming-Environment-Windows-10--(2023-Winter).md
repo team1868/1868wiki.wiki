@@ -1,4 +1,4 @@
-These are the Windows 10 instructions. If you get stuck, ping the programming slack channel and include the step or command you got stuck on. **PLEASE ATTEMPT TO INSTALL AT HOME AND AT LEAST DOWNLOAD THE [`FRCLibResoures2023Windows.zip`](https://drive.google.com/drive/u/0/folders/1GcSrRmxbC65yopH1OPJ6GHF1JWbG6KRX) BEFORE COMING TO LAB. DO NOT WAIT UNTIL THE LAST MINUTE!** It may take 2-3 hours.
+These are the Windows 10 instructions. If you get stuck, ping the programming slack channel and include the step or command you got stuck on. **PLEASE ATTEMPT TO INSTALL AT HOME AND AT LEAST DOWNLOAD THE [`FRCLibResoures2023Windows10+.zip`](https://drive.google.com/drive/u/0/folders/1GcSrRmxbC65yopH1OPJ6GHF1JWbG6KRX) BEFORE COMING TO LAB. DO NOT WAIT UNTIL THE LAST MINUTE!** It may take 2-3 hours.
 
 Before starting:
 * Make sure you have admin access on this computer
@@ -24,32 +24,33 @@ Additionally, the following command line and version control utilities will also
 ***
 
 ## Initial instructions (Bare minimum before lab)
-* Download and unzip FRCLibResoures2022Windows.zip
-    * There now should be a folder with necessary resources at ~/Downloads/FRCLibResoures2022Windows10.
+* Download and unzip FRCLibResoures2023Windows10+.zip
+    * There now should be a folder with necessary resources at ~/Downloads/FRCLibResoures2023Windows10.
 
 ## VSCode & WPILIB
-Installs WPILib 2022.4.1 with VSCode 1.63.2.
+Installs WPILib 2023.1.1 with VSCode 1.74.2.
 
-1. In Downloads/FRCLibResoures2022Windows10, open WPILib_Windows64-2022.4.1.iso to mount the installer
+1. In Downloads/FRCLibResoures2023Windows10+, open WPILib_Windows64-2023.3.1.iso to mount the installer
 2. Open the WPILibInstaller
 3. Inside the installer
     * Select Start
     * Select Install for this User
-    * Select Select existing VS Code zip for offline install on this computer and in the pop up file selection window choose `WPILib-VSCode-1.63.2.zip` found in the `~/Downloads/FRCLibResoures2022Windows10` directory.
+    * Select Select existing VS Code zip for offline install on this computer and in the pop up file selection window choose `WPILib-VSCode-1.74.2.zip` found in the `~/Downloads/FRCLibResoures2023Windows10+` directory.
+![VS CODE](https://cdn.discordapp.com/attachments/667908923226849288/1019643621655457882/vscode.png)
 4. Click Finish .
 
-## Install Visual Studio 2022
-1. In `~/Downloads/FRCLibResoures2022Windows10` run `VisualStudioSetup.exe`
+## Install Visual Studio 2023
+1. In `~/Downloads/FRCLibResoures2023Windows10+` run `VisualStudioSetup.exe`
 2. Select and make sure the `Desktop Development with C++` box is checked for installation
 3. Select `Install` and follower any remaining installer instructions
 
 ## 3rd party WPILib library installers
 1. NI Game tools
     * Uninstall the previous years game tools if you have them already installed
-    * Use the `ni-frc-2022-game-tools_22.0.1_offline` installer to install all default tools
+    * Use the `ni-frc-2023-game-tools_23.0.0_offline` installer to install all default tools
     * Disable fast bootup during this installation
 2. FRC Radio Configuration Utility
-    * Unzip `FRC_Radio_Configuration_22_0_1` and move the application to your desktop.
+    * Open the `FRC_Radio_Configuration_23_0_2` installer and follow the installer instructions
 3. CTRE Phoenix Framework
     * Use the `CTRE_Phoenix_Framework_v5.21.3.0` application to install all CTRE tools and libraries
 4. Rev Hardware Client
