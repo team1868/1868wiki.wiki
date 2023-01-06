@@ -39,7 +39,7 @@ Installs WPILib 2023.1.1 with VSCode 1.74.2.
 ![VS CODE](https://cdn.discordapp.com/attachments/667908923226849288/1019643621655457882/vscode.png)
 4. Click Finish .
 
-## Install Visual Studio 2023
+## Install Visual Studio 2022
 1. In `~/Downloads/FRCLibResoures2023Windows10+` run `VisualStudioSetup.exe`
 2. Select and make sure the `Desktop Development with C++` box is checked for installation
 3. Select `Install` and follower any remaining installer instructions
