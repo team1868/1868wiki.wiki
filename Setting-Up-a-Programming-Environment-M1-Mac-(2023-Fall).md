@@ -23,6 +23,13 @@ Additionally, the following command line and version control utilities will also
 1. Run `xcode-select --install`
 2. Follow the App Store instructions to install Xcode Developer Tools
 
+### Install Homebrew
+1. Run `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"`
+2. You will need to enter your password to installe
+3. Run `echo '# Set PATH, MANPATH, etc., for Homebrew.' >> ~/.zprofile`
+4. Run `echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> ~/.zprofile`
+5. Run `eval "$(/opt/homebrew/bin/brew shellenv)"`
+
 ### Downloads
 * Download and unzip [`FRCLibResources2023M1Mac.zip`](https://drive.google.com/drive/folders/1ATLH8ThujsxCRlkLSCcgYVKoJcTqe1xu)
 
