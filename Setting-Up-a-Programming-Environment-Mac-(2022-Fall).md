@@ -19,7 +19,7 @@ Additionally, the following command line and version control utilities will also
 
 ## Initial instructions (Bare minimum before lab)
 
-* Download and unzip [`FRCLibResoures2022Mac.zip`](https://drive.google.com/drive/u/3/folders/1GcSrRmxbC65yopH1OPJ6GHF1JWbG6KRX)
+* Download and unzip [`FRCLibResoures2022Mac.zip`](https://drive.google.com/drive/folders/1ATLH8ThujsxCRlkLSCcgYVKoJcTqe1xu)
 
     * There now should be a folder with necessary resources at `~/Downloads/FRCLibResoures2022Mac`.
 
