@@ -11,3 +11,80 @@ This instruction set will install the 2023 resources for:
 * FRC Game Tools
 * REV Hardware Clients
 * Phoenix Tuner
+
+Additionally, the following command line and version control utilities will also be installed:
+* choco -- a windows package manager, like apt and homebrew
+* git
+* llvm -- includes clang-format
+* pre-commit
+* unzip
+* python
+* pip
+
+***
+
+## Initial instructions (Bare minimum before lab)
+* Download and unzip FRCLibResoures2022Windows.zip
+    * There now should be a folder with necessary resources at ~/Downloads/FRCLibResoures2022Windows10.
+
+## VSCode & WPILIB
+Installs WPILib 2022.4.1 with VSCode 1.63.2.
+
+1. In Downloads/FRCLibResoures2022Windows10, open WPILib_Windows64-2022.4.1.iso to mount the installer
+2. Open the WPILibInstaller
+3. Inside the installer
+    * Select Start
+    * Select Install for this User
+    * Select Select existing VS Code zip for offline install on this computer and in the pop up file selection window choose `WPILib-VSCode-1.63.2.zip` found in the `~/Downloads/FRCLibResoures2022Windows10` directory.
+4. Click Finish .
+
+## Install Visual Studio 2022
+1. In `~/Downloads/FRCLibResoures2022Windows10` run `VisualStudioSetup.exe`
+2. Select and make sure the `Desktop Development with C++` box is checked for installation
+3. Select `Install` and follower any remaining installer instructions
+
+## 3rd party WPILib library installers
+1. NI Game tools
+    * Uninstall the previous years game tools if you have them already installed
+    * Use the `ni-frc-2022-game-tools_22.0.1_offline` installer to install all default tools
+    * Disable fast bootup during this installation
+2. FRC Radio Configuration Utility
+    * Unzip `FRC_Radio_Configuration_22_0_1` and move the application to your desktop.
+3. CTRE Phoenix Framework
+    * Use the `CTRE_Phoenix_Framework_v5.21.3.0` application to install all CTRE tools and libraries
+4. Rev Hardware Client
+    * Use `REV-Hardware-Client-Setup-1.4.3` to install REV's hardware toolset
+
+## Developer tools and more 3rd part WPILib libraries
+1. Run a new `Command Prompt` window in administrator mode
+    * Search for command prompt, right click the application, and select run as admin
+2. Copy and paste the following commands to install choco:
+```
+PowerShell -ExecutionPolicy Bypass
+SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))
+```
+3. Copy and paste the following commands **ONE AT A TIME** to install developer tools:
+```
+choco install git -y
+choco install llvm -y
+choco install unzip -y
+choco install python -y
+```
+4. Run another `Command Prompt` window in administrator mode
+5. Copy and paste the following commands to install pre-commit:
+```
+pip install pre-commit
+```
+
+## Install VSCode plugins
+1. Open VSCode
+2. Select `Extensions` from the left navigation bar
+
+![Extensions](https://cdn.discordapp.com/attachments/667908923226849288/1019642563751313408/extensions.png)
+
+3. Search for `ms-vsliveshare.vsliveshare`
+4. Install the `Live Share` extension
+5. Search for `xaver.clang-format`
+6. Install the `Clang-Format` extension
+
+![Clang Format](https://cdn.discordapp.com/attachments/667908923226849288/1019642109143298118/clang_format.png)
