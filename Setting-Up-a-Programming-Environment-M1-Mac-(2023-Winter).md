@@ -25,9 +25,9 @@ Additionally, the following command line and version control utilities will also
 
 ### Install Homebrew
 1. Run `/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install.sh)"`
-2. You will need to enter your password to installe
-3. Run `echo '# Set PATH, MANPATH, etc., for Homebrew.' >> ~/.zprofile`
-4. Run `echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> ~/.zprofile`
+2. You will need to enter your password to install
+3. Run `echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> ~/.zprofile`
+4. Run `echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> ~/.bash_profile`
 5. Run `eval "$(/opt/homebrew/bin/brew shellenv)"`
 
 ### Downloads
