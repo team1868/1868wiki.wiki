@@ -31,7 +31,7 @@ Additionally, the following command line and version control utilities will also
 5. Run `eval "$(/opt/homebrew/bin/brew shellenv)"`
 
 ### Downloads
-* Download and unzip [`FRCLibResources2023IntelMac.zip`](https://drive.google.com/drive/folders/1ATLH8ThujsxCRlkLSCcgYVKoJcTqe1xu)
+* Download and unzip [`FRCLibResources2023IntelMac.zip`](https://drive.google.com/drive/u/3/folders/1GcSrRmxbC65yopH1OPJ6GHF1JWbG6KRX)
 
     * There now should be a folder with necessary resources at `~/Downloads/FRCLibResources2023IntelMac`.
 
