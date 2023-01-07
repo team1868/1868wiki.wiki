@@ -56,7 +56,7 @@ Installs WPILib 2023.1.1 with VSCode 1.74.2.
 4. Rev Hardware Client
     * Use `REV-Hardware-Client-Setup-1.4.3` to install REV's hardware toolset
 
-## Developer tools and more 3rd part WPILib libraries
+## Developer tools and more 3rd part WPILib libraries (skip if already installed in 2022)
 1. Run a new `Command Prompt` window in administrator mode
     * Search for command prompt, right click the application, and select run as admin
 2. Copy and paste the following commands to install choco:
