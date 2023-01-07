@@ -39,7 +39,7 @@ Installs WPILib 2023.1.1 with VSCode 1.74.2.
 ![VS CODE](https://cdn.discordapp.com/attachments/667908923226849288/1019643621655457882/vscode.png)
 4. Click Finish .
 
-## Install Visual Studio 2022
+## Install Visual Studio 2022 (skip if already installed in 2022)
 1. In `~/Downloads/FRCLibResoures2023Windows10+` run `VisualStudioSetup.exe`
 2. Select and make sure the `Desktop Development with C++` box is checked for installation
 3. Select `Install` and follower any remaining installer instructions
@@ -52,7 +52,7 @@ Installs WPILib 2023.1.1 with VSCode 1.74.2.
 2. FRC Radio Configuration Utility
     * Open the `FRC_Radio_Configuration_23_0_2` installer and follow the installer instructions
 3. CTRE Phoenix Framework
-    * Use the `CTRE_Phoenix_Framework_v5.21.3.0` application to install all CTRE tools and libraries
+    * Use the `CTRE_Phoenix_Framework_v5.30.2.1` application to install all CTRE tools and libraries
 4. Rev Hardware Client
     * Use `REV-Hardware-Client-Setup-1.4.3` to install REV's hardware toolset
 
