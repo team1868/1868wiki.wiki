@@ -41,9 +41,9 @@
 
 * Directory structure of files will be reviewed on a per project basis. Library like code that is more independent of the specific robot implementation should usually be contained in directories that make it easy to copy/port to other projects
     * Directories should be lowercase
-    * Logical groups of commands should collected in a directory within `cpp/commands/grouping`
-    * The [swerve code repository developed for 2023](https://github.com/team1868/swerve1868) is currently the best example for directory structure
-* Subsystem class definition (`.cpp`) and class declaration (`.h`) should be in dedicated files named to match the class contained
+    * Logical groups of commands should be collected in a directory within `java/commands/grouping`
+    * The [2023 robot code in Java](https://github.com/team1868/offseason2023) is currently the best example for directory structure
+* Subsystem class definition (e.g. 'Elevator.java') should be in dedicated files named to match the class contained
 * Base commands should be defined within dedicated files named to match the command contained
 * Multiple parallel or sequential command groups may be defined or declared within a single file
     * Command must be logically grouped and may be split depending on total file length
@@ -51,10 +51,10 @@
 * Multiple commands that enhance and extend a base command may be defined or declared within a single file
     * Commands must stay logically grouped and may be split depending on total file length
     * Name the file something that encapsulates the logical group of commands
-* Constant and configuration value headers should be named in `ALL_CAPS.h`
-    * `PORTS` files contain sensor/motor ID and port numbers
-    * `CONFS` files contain constants used by .h files in declaration
-    * `CONSTS` files contain constants used in implementation and definition
+* Constant and configuration value headers should be named in `ALL_CAPS.java`
+    * `PORTS` file contains sensor/motor ID and port numbers
+    * `CONFS` files contain constants used in declaration
+    * Enum files contain constants used in implementation and definition that are grouped logically
 
 
 ## Code Standards
@@ -67,7 +67,7 @@
 1. Code flow
     1. Code should be simplistic, logically organized, and self explanatory
     2. Organizing groups of logical operations and functions prevents monolithic functions
-        1. e.g. grouping the smartdashboard initialization actions and grouping the smartdashboard update actions in their own functions makes the code more readable by reducing the length of constructor and periodic functions
+        1. e.g. grouping the SmartDashboard initialization actions and grouping the SmartDashboard update actions in their own functions makes the code more readable by reducing the length of constructor and periodic functions
 2. Code commenting
     1. Well written code that logically flows should not necessitate consistent commenting
     2. If commenting out a large block of code, comment and note why it’s commented and why it should remain in the code commented out rather than deleted entirely
@@ -76,7 +76,7 @@
         2. TUNE for values that need to be verified and potentially retuned
         3. COMPCHECK for values that need to be verified and retuned at every competition
 3. Logical naming
-    1. Variables should be logically and intuitively names (see Variable Naming Conventions section)
+    1. Variables should be logically and intuitively named (see Variable Naming Conventions section)
 4. Units and typing
     1. Strict typing should be used wherever possible
         1. Hold onto the type for as long as possible, only converting to a raw double value when invoking a library function
@@ -93,7 +93,7 @@
 
 * Local variables should use `camelCase` formatting
     * Units should not be included in the variable name, strict typing should handle this info for us
-* Functions should use `CapitalCase` formatting
+* Functions should use `camelCase` formatting
 * Class names should use `CapitalCase`
     * For classes that are questionably 1 or 2 words, please assume they are 1 word
         * `Controlboard` rather than `ControlBoard`
@@ -103,7 +103,7 @@
 * All member variables should use a `_` prefix to the camelCase name – e.g. `_variableName`
 * Global and static class constants should be ALL_CAPITAL_LETTERS_WITH_UNDERSCORES
     * const variables should follow standard member variable naming
-* Enums typenames should follow class naming convention (`CapitalCase`)
+* Enums type names should follow class naming convention (`CapitalCase`)
     * Enum values should follow global and static class naming convention (`ALL_CAPS`)
 
 
@@ -111,43 +111,33 @@
 
 
 
-* Auto typing may be used for local variables within functions
-    * In general use auto when
-        * Receiving a value from a function (`auto val = function(example);`)
-        * Getting a derived type from a unit operation (`auto speed = 5_m / 1_s;`).
-* Right `const` definitions where possible
-    * `double const` (rather than `const double`)
+* Right constant definitions where possible (static, final)
+    * e.g. in order of `public static final double`
 * Use [ternary functions](https://www.w3schools.com/cpp/cpp_conditions_shorthand.asp) liberally
     * Code readability is a top priority, ternary functions usually improve code readability but there are edge cases where if else statements are acceptable
 * Spaces not tabs, vscode will automatically convert them with correct configuration
     * 4 spaces indent for standard tab
     * 3 space indent on public, private, and other keywords
 * Empty newline at end of file
-* #include can use `<>` or `""` around the include file name and path. We will try to be consistent and use `""` for any header files written by us and `<>` for library level header files from C++ standard lib or the various FRC specific vendor libraries.
-    * Includes should be grouped `<>` vs. `""` syntax and alphabetized within those groups
-* Use minimal headers everywhere
-    * .h files should only include the headers necessary to declare the class
-    * Header files necessary to define the class should be added to the `.cpp` file
-    * Minimizing the number of includes and optimizing the location of the includes has a huge impact on build times
-
-
-[Example .h file](https://github.com/team1868/swerve365/blob/main/src/main/include/subsystems/VisionController.h)
-
-[Example .cpp file](https://github.com/team1868/swerve365/blob/main/src/main/cpp/subsystems/Drivetrain.cpp)
+* Imports should be grouped in alphabetical order within 
+    * Avoid bulk imports (e.g. use "import frc.robot.constants.ElevatorConfs.ElevatorControl" instead of "import frc.robot.constants.ElevatorConfs.*")
 
 
 
+<!---
 * Namespace usage
     * Use namespaces whenever unit libraries are included
     * Use namespace when necessary to improve readability
         * e.g. long chains of  namespaces from the ctre library
     * We never utilize`using namespace std` or `using namespace frc`
 * Explicit memory management
-    * The `new` operator should never be used!!!!!!!!
+--->
 * Constructors
+    * The order in which they are declared should match the order of the arguments and order of initialization
+<!---
+    * The `new` operator should never be used!!!!!!!!
     * Constructors should use initializer lists whenever possible
     * Any object that relies on constexpr values pulled from a constants header should be initialized in the .h file rather than in the constructor
-        * The order in which they are declared should match the order of the arguments and order of initialization
 
 TODO add example
 
@@ -187,3 +177,4 @@ class ExampleCommand : {
     Controlboard& _controlboard;
 };
 ```
+--->
