@@ -6,9 +6,14 @@ Welcome to the Space Cookies programming wiki!
 - [2022 swerve CAD](https://cad.onshape.com/documents/639d358e8a8578c9c20c6420/w/e2cd3b867a646f0fa680093c/e/96e65366677f463dd248873d?renderMode=0&uiState=63b8f5f1d3bd0406c60ce60e)
 
 # Resources for Programmers
+[WPILib API Java Docs](https://github.wpilib.org/allwpilib/docs/release/java/index.html)
+[CTRE Phoenix Java Docs](https://api.ctr-electronics.com/phoenix/release/java/)
+
 ## General
 - [git help](https://github.com/team1868/1868wiki/wiki/Project-Creation-and-%60git%60-Help)
 - [Conventions](https://github.com/team1868/1868wiki/wiki/Coding-Conventions)
-- [Setting Up Programming Environment Intel Mac](https://github.com/team1868/1868wiki/wiki/Setting-Up-a-Programming-Environment-Intel-Mac-(2023-Winter))
-- [Setting Up Programming Environment M1 Mac](https://github.com/team1868/1868wiki/wiki/Setting-Up-a-Programming-Environment-M1-Mac-(2023-Winter))
-- [Setting Up Programming Environment Windows 10+](https://github.com/team1868/1868wiki/wiki/Setting-Up-a-Programming-Environment-Windows-10--(2023-Winter))
+
+## Setting up Programming Environment
+- [Intel Mac](https://github.com/team1868/1868wiki/wiki/Setting-Up-a-Programming-Environment-Intel-Mac-(2023-Winter))
+- [M1/M2 Mac](https://github.com/team1868/1868wiki/wiki/Setting-Up-a-Programming-Environment-M1-Mac-(2023-Winter))
+- [Windows 10+](https://github.com/team1868/1868wiki/wiki/Setting-Up-a-Programming-Environment-Windows-10--(2023-Winter))
