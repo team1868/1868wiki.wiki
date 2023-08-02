@@ -3,7 +3,7 @@ These are the MacOS instructions. If you get stuck, ping the programming slack c
 Before starting:
 * Save and close other application work (installation may require restarting computer)
 * Connect to good wifi (LAB WIFI IS NOT GOOD WIFI)
-* Verify your Mac OS version is above Catalina (Big Sur, Monterey, Ventura are the supported OS versions)
+* Verify your Mac OS version is 11 or higher
 
 This instruction set will install the 2023 resources for:
 * VSCode with WPILib
@@ -37,9 +37,9 @@ Additionally, the following command line and version control utilities will also
 
 ## VSCode & WPILIB
 
-Installs `WPILib 2023.1.1` with `VSCode 1.74.2`.
+Installs `WPILib 2023.4.3` with `VSCode 1.74.2`.
 
-1. In `~/Downloads/FRCLibResources2023M1Mac`, open `WPILib_macOS-Arm64-2023.1.1.dmg` to mount the installer
+1. In `~/Downloads/FRCLibResources2023M1Mac`, open `WPILib_macOS-Arm64-2023.4.3.dmg` to mount the installer
 2. Open the `WPILibInstaller`
 3. Inside the installer
   * Select `Start`
