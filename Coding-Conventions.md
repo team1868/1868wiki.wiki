@@ -92,7 +92,7 @@
 
 
 * Local variables should use `camelCase` formatting
-    * Units should be included in the variable name (e.g. _velocityDeg)
+    * Units should be included in the variable name (e.g. angleDeg, velocityMPS)
 * Functions should use `camelCase` formatting
 * Class names should use `CapitalCase`
     * For classes that are questionably 1 or 2 words, please assume they are 1 word
