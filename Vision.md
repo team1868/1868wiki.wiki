@@ -25,3 +25,10 @@ PhotonVision documentation:
 Vision + localization example codes:
 * (Using PhotonVision) https://github.com/PhotonVision/photonvision/tree/master/photonlib-java-examples/src/main/java/org/photonlib/examples/simposeest
 * (WPILIB docs) https://docs.wpilib.org/en/latest/docs/software/advanced-controls/state-space/state-space-pose_state-estimators.html
+
+# 2023
+Code is currently ran on two OPIs with two Arducams with PhotonVision. 
+PhotonVision checks if there are Apriltags and calculates distance, returning a pose that is added to the estimator. Most recent calibration configs are in the frc2023 repo. 
+Vision/PhotonVision documentation:
+* (Apriltags) https://docs.photonvision.org/en/latest/docs/getting-started/pipeline-tuning/apriltag-tuning.html
+* (Calibration) https://www.calibdb.net/
