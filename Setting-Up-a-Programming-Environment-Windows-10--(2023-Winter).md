@@ -8,8 +8,7 @@ Before starting:
 
 This instruction set will install the 2023 resources for:
 * VSCode with WPILib
-* FRC Game Tools
-* REV Hardware Clients
+* REV Hardware Clients (Optional)
 * Phoenix Tuner
 
 Additionally, the following command line and version control utilities will also be installed:
@@ -28,9 +27,9 @@ Additionally, the following command line and version control utilities will also
     * There now should be a folder with necessary resources at ~/Downloads/FRCLibResoures2023Windows10.
 
 ## VSCode & WPILIB
-Installs WPILib 2023.1.1 with VSCode 1.74.2.
+Installs WPILib 2023.4.3 with VSCode 1.74.2.
 
-1. In Downloads/FRCLibResoures2023Windows10+, open WPILib_Windows64-2023.3.1.iso to mount the installer
+1. In Downloads/FRCLibResoures2023Windows10+, open WPILib_Windows64-2023.4.3.iso to mount the installer
 2. Open the WPILibInstaller
 3. Inside the installer
     * Select Start
@@ -45,15 +44,9 @@ Installs WPILib 2023.1.1 with VSCode 1.74.2.
 3. Select `Install` and follower any remaining installer instructions
 
 ## 3rd party WPILib library installers
-1. NI Game tools
-    * Uninstall the previous years game tools if you have them already installed
-    * Use the `ni-frc-2023-game-tools_23.0.0_offline` installer to install all default tools
-    * Disable fast bootup during this installation
-2. FRC Radio Configuration Utility
-    * Open the `FRC_Radio_Configuration_23_0_2` installer and follow the installer instructions
-3. CTRE Phoenix Framework
+1. CTRE Phoenix Framework
     * Use the `CTRE_Phoenix_Framework_v5.30.2.1` application to install all CTRE tools and libraries
-4. Rev Hardware Client
+2. Rev Hardware Client (Optional)
     * Use `REV-Hardware-Client-Setup-1.4.3` to install REV's hardware toolset
 
 ## Developer tools and more 3rd part WPILib libraries (skip if already installed in 2022)
