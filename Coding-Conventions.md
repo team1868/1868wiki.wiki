@@ -2,7 +2,7 @@
 
 
 
-[https://drive.google.com/file/d/1AaitTcJ-jN28XQToEIIosHvlcDQ2g0t3/view?usp=sharing](Style guide)
+[Style guide](https://drive.google.com/file/d/1AaitTcJ-jN28XQToEIIosHvlcDQ2g0t3/view?usp=sharing)
 
 
 
