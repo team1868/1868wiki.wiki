@@ -2,7 +2,7 @@
 In alphabetical order:
 ## Autonomous
 
-## Drivetrain 
+## [Drivetrain](https://github.com/team1868/1868wiki/wiki/Drivetrain)
 
 ## [Superstructure](https://github.com/team1868/1868wiki/wiki/Superstructure)
 
