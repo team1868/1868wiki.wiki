@@ -4,6 +4,6 @@ In alphabetical order:
 
 ## Drivetrain 
 
-## Superstructure
+## [Superstructure](https://github.com/team1868/1868wiki/wiki/Superstructure)
 
 ## Vision
