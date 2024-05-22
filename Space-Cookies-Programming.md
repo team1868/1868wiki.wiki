@@ -6,4 +6,4 @@ In alphabetical order:
 
 ## [Superstructure](https://github.com/team1868/1868wiki/wiki/Superstructure)
 
-## Vision
+## [Vision](https://github.com/team1868/1868wiki/wiki/Vision)
