@@ -1,14 +1,12 @@
-These are the MacOS instructions. If you get stuck, ping the programming slack channel and include the log.txt file that if there are script failures. **PLEASE ATTEMPT TO INSTALL AT HOME AND AT LEAST DOWNLOAD THE [`FRCLibResoures2022Mac.zip`](https://drive.google.com/drive/folders/1ATLH8ThujsxCRlkLSCcgYVKoJcTqe1xu) BEFORE COMING TO LAB. DO NOT WAIT UNTIL THE LAST MINUTE!** It may take 2-3 hours.
+These are the MacOS instructions. If you get stuck, ping the programming slack channel and include the log.txt file that if there are script failures. **PLEASE ATTEMPT TO INSTALL AT HOME AND AT LEAST DOWNLOAD THE [`FRCLibResouresAppleSiliconMac.zip`](https://drive.google.com/drive/folders/1ATLH8ThujsxCRlkLSCcgYVKoJcTqe1xu) BEFORE COMING TO LAB. DO NOT WAIT UNTIL THE LAST MINUTE!** It may take 2-3 hours.
 
 Before starting:
 * Save and close other application work (installation may require restarting computer)
 * Connect to good wifi (LAB WIFI IS NOT GOOD WIFI)
 
-This instruction set will install the 2022 resources for:
+This instruction set will install the 2024 resources for:
 * VSCode with WPILib
-* NavX Library from KauaiLabs
-* Phoenix Library from CTRE
-* Spark Max software from Rev Robotics
+* Phoenix 5 and 6 Libraries from CTRE
 * PhotonVision resources
 
 Additionally, the following command line and version control utilities will also be installed:
@@ -19,20 +17,20 @@ Additionally, the following command line and version control utilities will also
 
 ## Initial instructions (Bare minimum before lab)
 
-* Download and unzip [`FRCLibResoures2022Mac.zip`](https://drive.google.com/drive/folders/1ATLH8ThujsxCRlkLSCcgYVKoJcTqe1xu)
+* Download and unzip [`FRCLibResouresAppleSiliconMac.zip`](https://drive.google.com/drive/folders/1ATLH8ThujsxCRlkLSCcgYVKoJcTqe1xu)
 
-    * There now should be a folder with necessary resources at `~/Downloads/FRCLibResoures2022Mac`.
+    * There now should be a folder with necessary resources at `~/Downloads/FRCLibResouresMac202432`.
 
 ## VSCode & WPILIB
 
-Installs `WPILib 2022.4.1` with `VSCode 1.63.2`.
+Installs `WPILib 2024.3.2` with `VSCode 1.85.1`.
 
-1. In `~/Downloads/FRCLibResoures2022Mac`, open `WPILib_macOS-2022.4.1.dmg` to mount the installer
+1. In `~/Downloads/FRCLibResouresMac202432`, open `WPILib_macOS-2024.3.2.dmg` to mount the installer
 2. Open the `WPILibInstaller`
 3. Inside the installer
   * Select `Start`
   * Select `Install for this User`
-  * Select `Select existing VS Code zip for offline install on this computer` and in the pop up file selection window choose `WPILib-VSCode-1.63.2.zip` found in the `~/Downloads/FRCLibResoures2022Mac` directory.
+  * Select `Select existing VS Code zip for offline install on this computer` and in the pop up file selection window choose `VSCode-1.85.1-Mac.zip` found in the `~/Downloads/FRCLibResouresMac202432` directory.
 
 ![VS CODE](https://cdn.discordapp.com/attachments/667908923226849288/1019643621655457882/vscode.png)
 
@@ -47,7 +45,7 @@ Installs `WPILib 2022.4.1` with `VSCode 1.63.2`.
 1. Open a terminal
 2. Navigate to the unzipped and downloaded resources
 ```
-cd ~/Downloads/FRCLibResoures2022Mac
+cd ~/Downloads/FRCLibResouresMac202432
 ```
 3. Run the install script
 ```
@@ -62,7 +60,11 @@ cd ~/Downloads/FRCLibResoures2022Mac
 
 ![Extensions](https://cdn.discordapp.com/attachments/667908923226849288/1019642563751313408/extensions.png)
 
-3. Search for `xaver.clang-format`
-4. Install the `Clang-Format` extension
+3. Search for `ms-vsliveshare.vsliveshare`
+4. Install the `Live Share` extension
+5. Search for `xaver.clang-format`
+6. Install the `Clang-Format` extension
+7. Search for `streetsidesoftware.code-spell-checker`
+8. Install the `Code Spell Checker` extension
 
 ![Clang Format](https://cdn.discordapp.com/attachments/667908923226849288/1019642109143298118/clang_format.png)
