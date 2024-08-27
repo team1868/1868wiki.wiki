@@ -14,6 +14,6 @@ Welcome to the Space Cookies programming wiki!
 - [Conventions](https://github.com/team1868/1868wiki/wiki/Coding-Conventions)
 
 ## Setting up Programming Environment
-- [Intel Mac](https://github.com/team1868/1868wiki/wiki/Setting-Up-a-Programming-Environment-Intel-Mac-(2023-Winter))
-- [M1/M2 Mac](https://github.com/team1868/1868wiki/wiki/Setting-Up-a-Programming-Environment-M1-M2-Mac-(2023-Fall))
-- [Windows 10+](https://github.com/team1868/1868wiki/wiki/Setting-Up-a-Programming-Environment-Windows-10--(2023-Winter))
+- [Intel Mac](https://github.com/team1868/1868wiki/wiki/Setting-Up-a-Programming-Environment-Intel-Mac-(2024-Winter))
+- [Apple Silicon Mac](https://github.com/team1868/1868wiki/wiki/Setting-Up-a-Programming-Environment-Apple-Silicon-Mac-(2024-Winter))
+- [Windows 10+](https://github.com/team1868/1868wiki/wiki/Setting-Up-a-Programming-Environment-Windows-10--(2024-Winter))
