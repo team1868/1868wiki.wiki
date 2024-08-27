@@ -1,4 +1,4 @@
-These are the Windows 10 instructions. If you get stuck, ping the programming slack channel and include the step or command you got stuck on. **PLEASE ATTEMPT TO INSTALL AT HOME AND AT LEAST DOWNLOAD THE [`FRCLibResoures2023Windows10+.zip`](https://drive.google.com/drive/u/0/folders/1GcSrRmxbC65yopH1OPJ6GHF1JWbG6KRX) BEFORE COMING TO LAB. DO NOT WAIT UNTIL THE LAST MINUTE!** It may take 2-3 hours.
+These are the Windows instructions. If you get stuck, ping the programming slack channel and include the step or command you got stuck on. **PLEASE ATTEMPT TO INSTALL AT HOME AND AT LEAST DOWNLOAD THE [`FRCLibResouresWindows.zip`](https://drive.google.com/drive/u/0/folders/1GcSrRmxbC65yopH1OPJ6GHF1JWbG6KRX) BEFORE COMING TO LAB. DO NOT WAIT UNTIL THE LAST MINUTE!** It may take 2-3 hours.
 
 Before starting:
 * Make sure you have admin access on this computer
@@ -6,7 +6,7 @@ Before starting:
 * Save other application work (installation may require restarting computer)
 * Connect to good wifi (LAB WIFI IS NOT GOOD WIFI)
 
-This instruction set will install the 2023 resources for:
+This instruction set will install the 2024 resources for:
 * VSCode with WPILib
 * REV Hardware Clients (Optional)
 * Phoenix Tuner
@@ -23,23 +23,23 @@ Additionally, the following command line and version control utilities will also
 ***
 
 ## Initial instructions (Bare minimum before lab)
-* Download and unzip FRCLibResoures2023Windows10+.zip
-    * There now should be a folder with necessary resources at ~/Downloads/FRCLibResoures2023Windows10.
+* Download and unzip FRCLibResouresWindows.zip
+    * There now should be a folder with necessary resources at ~/Downloads/FRCLibResouresWindows202432.
 
 ## VSCode & WPILIB
-Installs WPILib 2023.4.3 with VSCode 1.74.2.
+Installs WPILib 2024.3.2 with VSCode 1.85.1.
 
-1. In Downloads/FRCLibResoures2023Windows10+, open WPILib_Windows64-2023.4.3.iso to mount the installer
+1. In Downloads/FRCLibResouresWindows, open WPILib_Windows-2024.3.2.iso to mount the installer
 2. Open the WPILibInstaller
 3. Inside the installer
     * Select Start
     * Select Install for this User
-    * Select Select existing VS Code zip for offline install on this computer and in the pop up file selection window choose `WPILib-VSCode-1.74.2.zip` found in the `~/Downloads/FRCLibResoures2023Windows10+` directory.
+    * Select Select existing VS Code zip for offline install on this computer and in the pop up file selection window choose `WPILib-VSCode-1.74.2.zip` found in the `~/Downloads/FRCLibResouresWindows202432` directory.
 ![VS CODE](https://cdn.discordapp.com/attachments/667908923226849288/1019643621655457882/vscode.png)
 4. Click Finish .
 
 ## Install Visual Studio 2022 (skip if already installed in 2022)
-1. In `~/Downloads/FRCLibResoures2023Windows10+` run `VisualStudioSetup.exe`
+1. In `~/Downloads/FRCLibResouresWindows202432` run `VisualStudioSetup.exe`
 2. Select and make sure the `Desktop Development with C++` box is checked for installation
 3. Select `Install` and follower any remaining installer instructions
 
@@ -80,5 +80,7 @@ pip install pre-commit
 4. Install the `Live Share` extension
 5. Search for `xaver.clang-format`
 6. Install the `Clang-Format` extension
+7. Search for `streetsidesoftware.code-spell-checker`
+8. Install the `Code Spell Checker` extension
 
 ![Clang Format](https://cdn.discordapp.com/attachments/667908923226849288/1019642109143298118/clang_format.png)
