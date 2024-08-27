@@ -17,7 +17,7 @@ Additionally, the following command line and version control utilities will also
 
 ## Initial instructions (Bare minimum before lab)
 
-* Download and unzip [`FRCLibResouresAppleSiliconMac.zip`](https://drive.google.com/drive/folders/1ATLH8ThujsxCRlkLSCcgYVKoJcTqe1xu)
+* Download and unzip [`FRCLibResouresAppleSiliconMac.zip`](https://drive.google.com/file/d/19_IouIWw2OP7j46JpT9ME1Ecb5X4ecjV)
 
     * There now should be a folder with necessary resources at `~/Downloads/FRCLibResouresMac202432`.
 
