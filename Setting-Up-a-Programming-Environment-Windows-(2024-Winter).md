@@ -34,11 +34,11 @@ Installs WPILib 2024.3.2 with VSCode 1.85.1.
 3. Inside the installer
     * Select Start
     * Select Install for this User
-    * Select Select existing VS Code zip for offline install on this computer and in the pop up file selection window choose `WPILib-VSCode-1.74.2.zip` found in the `~/Downloads/FRCLibResouresWindows202432` directory.
+    * Select Select existing VS Code zip for offline install on this computer and in the pop up file selection window choose `VSCode-1.85.1-Windows.zip` found in the `~/Downloads/FRCLibResouresWindows202432` directory.
 ![VS CODE](https://cdn.discordapp.com/attachments/667908923226849288/1019643621655457882/vscode.png)
 4. Click Finish .
 
-## Install Visual Studio 2022 (skip if already installed in 2022)
+## Install Visual Studio 2024 (skip if already installed in 2024)
 1. In `~/Downloads/FRCLibResouresWindows202432` run `VisualStudioSetup.exe`
 2. Select and make sure the `Desktop Development with C++` box is checked for installation
 3. Select `Install` and follower any remaining installer instructions
