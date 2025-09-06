@@ -1,4 +1,4 @@
-These are the Windows instructions. If you get stuck, ping the programming slack channel and include the step or command you got stuck on. **PLEASE ATTEMPT TO INSTALL AT HOME AND AT LEAST DOWNLOAD THE [`FRCLibResouresWindows.zip`](https://drive.google.com/file/d/1_vDgN9BaHG-_hCK7zZLKFiZbXlNhGIoq) BEFORE COMING TO LAB. DO NOT WAIT UNTIL THE LAST MINUTE!** It may take 2-3 hours.
+These are the Windows instructions. If you get stuck, ping the programming slack channel and include the step or command you got stuck on. **PLEASE ATTEMPT TO INSTALL AT HOME AND AT LEAST DOWNLOAD THE [`FRCLibResourcesWindows202532.zip`](https://drive.google.com/file/d/1_vDgN9BaHG-_hCK7zZLKFiZbXlNhGIoq) BEFORE COMING TO LAB. DO NOT WAIT UNTIL THE LAST MINUTE!** It may take 2-3 hours.
 
 Before starting:
 * Make sure you have admin access on this computer
@@ -23,33 +23,32 @@ Additionally, the following command line and version control utilities will also
 ***
 
 ## Initial instructions (Bare minimum before lab)
-* Download and unzip FRCLibResouresWindows.zip
-    * There now should be a folder with necessary resources at ~/Downloads/FRCLibResouresWindows202432.
+* Download and unzip FRCLibResourcesWindows.zip
+    * There now should be a folder with necessary resources at ~/Downloads/FRCLibResourcesWindows202532.
 
 ## VSCode & WPILIB
-Installs WPILib 2024.3.2 with VSCode 1.85.1.
+Installs WPILIB2025.3.2 with VSCode 1.103.2
 
-1. In Downloads/FRCLibResouresWindows, open WPILib_Windows-2024.3.2.iso to mount the installer
+1. In Downloads/FRCLibResourcesWindows202532.zip, open WPILib_Windows-2025.3.2.iso to mount the installer
 2. Open the WPILibInstaller
 3. Inside the installer
     * Select Start
     * Select Install for this User
-    * Select Select existing VS Code zip for offline install on this computer and in the pop up file selection window choose `VSCode-1.85.1-Windows.zip` found in the `~/Downloads/FRCLibResouresWindows202432` directory.
-![VS CODE](https://cdn.discordapp.com/attachments/667908923226849288/1019643621655457882/vscode.png)
+    * Select Select existing VS Code zip for offline install on this computer and in the pop up file selection window choose `VSCode-1.103.2-Windows.zip` found in the `~/Downloads/FRCLibResourcesWindows202532` directory.
 4. Click Finish .
 
-## Install Visual Studio 2024 (skip if already installed in 2024)
-1. In `~/Downloads/FRCLibResouresWindows202432` run `VisualStudioSetup.exe`
+## Install Visual Studio (skip if already installed in 2024)
+1. In `~/Downloads/FRCLibResourcesWindows202532` run `VisualStudioSetup.exe`
 2. Select and make sure the `Desktop Development with C++` box is checked for installation
 3. Select `Install` and follower any remaining installer instructions
 
 ## 3rd party WPILib library installers
 1. CTRE Phoenix Framework
-    * Use the `CTRE_Phoenix_Framework_v5.30.2.1` application to install all CTRE tools and libraries
+    * Use the `CTRE_Phoenix_Framework_v25.3.2` application to install all CTRE tools and libraries
 2. Rev Hardware Client (Optional)
-    * Use `REV-Hardware-Client-Setup-1.4.3` to install REV's hardware toolset
+    * Use `REV-Hardware-Client-Setup-1.7.5` to install REV's hardware toolset
 
-## Developer tools and more 3rd part WPILib libraries (skip if already installed in 2022)
+## Developer tools and more 3rd part WPILib libraries (skip if already installed)
 1. Run a new `Command Prompt` window in administrator mode
     * Search for command prompt, right click the application, and select run as admin
 2. Copy and paste the following commands to install choco:
