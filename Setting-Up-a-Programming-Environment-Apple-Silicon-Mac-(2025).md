@@ -1,4 +1,4 @@
-These are the MacOS instructions. If you get stuck, ping the programming slack channel and include the log.txt file that if there are script failures. **PLEASE ATTEMPT TO INSTALL AT HOME AND AT LEAST DOWNLOAD THE [`FRCLibResourcesAppleSiliconMac2025.zip`](https://drive.google.com/file/d/19_IouIWw2OP7j46JpT9ME1Ecb5X4ecjV) BEFORE COMING TO LAB. DO NOT WAIT UNTIL THE LAST MINUTE!** It may take over an hour.
+These are the MacOS instructions. If you get stuck, ping the programming slack channel and include the log.txt file that if there are script failures. **PLEASE ATTEMPT TO INSTALL AT HOME AND AT LEAST DOWNLOAD THE [`FRCLibResourcesAppleSiliconMac2025.zip`](https://drive.google.com/file/d/1-WHX6qBO0HvHcYqTPigTomo9vgbGKCbI/view?usp=sharing) BEFORE COMING TO LAB. DO NOT WAIT UNTIL THE LAST MINUTE!** It may take over an hour.
 
 Before starting:
 * Save and close other application work (installation may require restarting computer)
@@ -17,7 +17,7 @@ Additionally, the following command line and version control utilities will also
 
 ## Initial instructions (Bare minimum before lab)
 
-* Download and unzip [`FRCLibResourcesAppleSiliconMac2025.zip`](https://drive.google.com/file/d/19_IouIWw2OP7j46JpT9ME1Ecb5X4ecjV)
+* Download and unzip [`FRCLibResourcesAppleSiliconMac2025.zip`](https://drive.google.com/file/d/1-WHX6qBO0HvHcYqTPigTomo9vgbGKCbI/view?usp=sharing)
 
     * There now should be a folder with necessary resources at `~/Downloads/FRCLibResourcesAppleSiliconMac2025`.
 
