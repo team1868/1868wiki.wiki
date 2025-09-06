@@ -1,4 +1,4 @@
-These are the Windows instructions. If you get stuck, ping the programming slack channel and include the step or command you got stuck on. **PLEASE ATTEMPT TO INSTALL AT HOME AND AT LEAST DOWNLOAD THE [`FRCLibResourcesWindows202532.zip`](https://drive.google.com/file/d/1_vDgN9BaHG-_hCK7zZLKFiZbXlNhGIoq) BEFORE COMING TO LAB. DO NOT WAIT UNTIL THE LAST MINUTE!** It may take 2-3 hours.
+These are the Windows instructions. If you get stuck, ping the programming slack channel and include the step or command you got stuck on. **WE WILL PROVIDE YOU A USB TO DOWNLOAD THE `FRCLibResourcesWindows202532`.zip FILE**
 
 Before starting:
 * Make sure you have admin access on this computer
