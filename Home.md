@@ -15,5 +15,5 @@ Welcome to the Space Cookies programming wiki!
 
 ## Setting up Programming Environment
 - [Intel Mac](https://github.com/team1868/1868wiki/wiki/Setting-Up-a-Programming-Environment-Intel-Mac-(2025))
-- [Apple Silicon Mac](https://github.com/team1868/1868wiki/wiki/Setting-Up-a-Programming-Environment-Apple-Silicon-Mac-(2024-Winter))
+- [Apple Silicon Mac](https://github.com/team1868/1868wiki/wiki/Setting-Up-a-Programming-Environment-Apple-Silicon-Mac-(2025))
 - [Windows 10+](https://github.com/team1868/1868wiki/wiki/Setting-Up-a-Programming-Environment-Windows-(2024-Winter))
