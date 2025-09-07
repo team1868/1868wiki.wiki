@@ -1,4 +1,4 @@
-These are the MacOS instructions. If you get stuck, ping the programming slack channel and include the log.txt file that if there are script failures. **IF YOU'RE DOING THIS AT LAB DURING THE FIRST WORKSHOP, WE WILL PROVIDE YOU A USB TO DOWNLOAD THESE FILES. OTHERWISE, PLEASE ATTEMPT TO INSTALL AT HOME AND AT LEAST DOWNLOAD THE [`FRCLibResources2025IntelMac.zip`](https://drive.google.com/file/d/19NRuEspNrLeOIWiMcTuEyZwdMyW_5zyf/view?usp=sharing) BEFORE COMING TO LAB. DO NOT WAIT UNTIL THE LAST MINUTE!** It may take over an hour.
+These are the MacOS instructions. If you get stuck, ping the programming slack channel and include the log.txt file that if there are script failures. **IF YOU'RE DOING THIS AT LAB DURING THE FIRST WORKSHOP, WE WILL PROVIDE YOU A USB TO DOWNLOAD THESE FILES. OTHERWISE, PLEASE ATTEMPT TO INSTALL AT HOME AND AT LEAST DOWNLOAD THE [`FRCLibResources2025IntelMac.zip`](https://drive.google.com/file/d/13xOvHms7NpzurGWCbdgnbpkaLmCT241g/view?usp=sharing) BEFORE COMING TO LAB. DO NOT WAIT UNTIL THE LAST MINUTE!** It may take over an hour.
 
 Before starting:
 * Save and close other application work (installation may require restarting computer)
@@ -28,7 +28,7 @@ Additionally, the following command line and version control utilities will also
 5. Run `eval "$(/opt/homebrew/bin/brew shellenv)"`
 
 ### Downloads
-* Download and unzip [`FRCLibResources2025IntelMac.zip`](https://drive.google.com/file/d/19NRuEspNrLeOIWiMcTuEyZwdMyW_5zyf/view?usp=sharing)
+* Download and unzip [`FRCLibResources2025IntelMac.zip`](https://drive.google.com/file/d/13xOvHms7NpzurGWCbdgnbpkaLmCT241g/view?usp=sharing)
 
     * There now should be a folder with necessary resources at `~/Downloads/FRCLibResourcesIntelMac2025`.
 
