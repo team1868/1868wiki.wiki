@@ -1,4 +1,4 @@
-These are the Windows instructions. If you get stuck, ping the programming slack channel and include the step or command you got stuck on. **WE WILL PROVIDE YOU A USB TO DOWNLOAD THE `FRCLibResourcesWindows202532`.zip FILE**
+These are the Windows instructions. If you get stuck, ping the programming slack channel and include the step or command you got stuck on. **IF YOU'RE DOING THIS AT LAB DURING THE FIRST WORKSHOP, WE WILL PROVIDE YOU A USB TO DOWNLOAD THESE FILES. OTHERWISE, PLEASE ATTEMPT TO INSTALL AT HOME AND AT LEAST DOWNLOAD THE [FRCLibResourcesWindows202532.zip](https://drive.google.com/file/d/1ktyHVFve2aHYjiIfaT1Vq6MmJ1aql_li/view?usp=sharing) BEFORE COMING TO LAB. DO NOT WAIT UNTIL THE LAST MINUTE!** It may take 2-3 hours.
 
 Before starting:
 * Make sure you have admin access on this computer
@@ -49,25 +49,8 @@ Installs WPILIB2025.3.2 with VSCode 1.103.2
     * Use `REV-Hardware-Client-Setup-1.7.5` to install REV's hardware toolset
 
 ## Developer tools and more 3rd part WPILib libraries (skip if already installed)
-1. Run a new `Command Prompt` window in administrator mode
-    * Search for command prompt, right click the application, and select run as admin
-2. Copy and paste the following commands to install choco:
-```
-PowerShell -ExecutionPolicy Bypass
-SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))
-```
-3. Copy and paste the following commands **ONE AT A TIME** to install developer tools:
-```
-choco install git -y
-choco install llvm -y
-choco install unzip -y
-choco install python -y
-```
-4. Run another `Command Prompt` window in administrator mode
-5. Copy and paste the following commands to install pre-commit:
-```
-pip install pre-commit
-```
+1. In ~/Downloads/FRCLibResouresWindows202532 run run-setup-dev-tools.bat
+    * This will request for Admin Privileges and run all the installers on Powershell, this might take several minutes to download and install.
 
 ## Install VSCode plugins
 1. Open VSCode
