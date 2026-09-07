@@ -7,4 +7,4 @@ Welcome to the Space Cookies programming wiki!
 [CTRE Phoenix6 C++ Docs](https://api.ctr-electronics.com/phoenix6/stable/cpp/index.html)
 
 ## General
-- [git help] (coming!)
+- Git help page coming!
